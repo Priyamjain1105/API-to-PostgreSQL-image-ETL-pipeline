@@ -2,6 +2,7 @@
 
 ### Automating Daily Space Media Ingestion with Apache Airflow, PostgreSQL, Astronomer & Docker
 
+[![LinkedIn Post Preview](https://github.com/user-attachments/assets/62267843-e568-4ebc-acfe-8b0f0b55e29c)](https://www.linkedin.com/feed/update/urn:li:ugcPost:7475110578689060865/)
 > **What happens when a business or platform depends on external data that changes every day — but there’s no reliable system to collect, structure, and store it automatically?**
 > Data gets missed. Teams waste time on repetitive API calls. Historical records become inconsistent. Analytics becomes unreliable. And the whole workflow depends on manual effort that doesn’t scale.
 
