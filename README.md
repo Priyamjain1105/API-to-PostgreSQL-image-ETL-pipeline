@@ -2,16 +2,33 @@
 
 ### Automating Daily Space Media Ingestion with Apache Airflow, PostgreSQL, Astronomer & Docker
 
-
-<img width="1152" height="648" alt="Untitled design (7) (1)" src="https://github.com/user-attachments/assets/95e1b48e-f113-4630-bcd1-4ba7603f9d5e" />
-
-
-
 <p align="center">
-<a  href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475110578689060865/">
-  <img src="https://github.com/user-attachments/assets/62267843-e568-4ebc-acfe-8b0f0b55e29c" alt="LinkedIn post preview" width="600" />
-</a>
+  <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475110578689060865/">
+    <img src="https://github.com/user-attachments/assets/95e1b48e-f113-4630-bcd1-4ba7603f9d5e" alt="Animated preview" width="800" />
+  </a>
 </p>
+
+
+
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475110578689060865/">
+       <img width="800" height="768" alt="IMBuUWuh5H9rk (1)" src="https://github.com/user-attachments/assets/15a0b8bd-4ebd-4fbd-b272-9501b39c15e8" />
+      </a>
+      <br />
+      <sub><b>Demo Preview</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475110578689060865/">
+        <img src="https://github.com/user-attachments/assets/62267843-e568-4ebc-acfe-8b0f0b55e29c" alt="LinkedIn post preview" />
+      </a>
+      <br />
+      <sub><b>LinkedIn Post</b></sub>
+    </td>
+  </tr>
+</table>
 
 > **What happens when a business or platform depends on external data that changes every day — but there’s no reliable system to collect, structure, and store it automatically?**
 > Data gets missed. Teams waste time on repetitive API calls. Historical records become inconsistent. Analytics becomes unreliable. And the whole workflow depends on manual effort that doesn’t scale.
