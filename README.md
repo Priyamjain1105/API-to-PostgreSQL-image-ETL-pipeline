@@ -1,6 +1,6 @@
 # 🚀 NASA APOD ETL Pipeline
 
-### Automating Daily Space Media Ingestion with Apache Airflow, PostgreSQL, Astronomer & Docker
+### Automating Daily Space Media Ingestion with Apache Airflow, PostgreSQL, Astronomer & Docker 
 
 <p align="center">
   <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475110578689060865/">
