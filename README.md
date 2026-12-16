@@ -11,11 +11,16 @@
 
 
 
+
+
+
+
+
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7475110578689060865/">
-       <img width="800" height="768" alt="IMBuUWuh5H9rk (1)" src="https://github.com/user-attachments/assets/15a0b8bd-4ebd-4fbd-b272-9501b39c15e8" />
+      <a href="https://youtu.be/ylcmIiGw-hY?si=znsK0lSpLgISr0iD">
+     <img width="1044" height="963" alt="image" src="https://github.com/user-attachments/assets/b3544e3b-c25e-4950-847d-13099004d257" />
       </a>
       <br />
       <sub><b>Demo Preview</b></sub>
@@ -36,6 +41,10 @@
 This project solves that problem by building a **scheduled ETL pipeline** that automatically fetches NASA’s **Astronomy Picture of the Day (APOD)** data every day, transforms the useful metadata, and stores it in **PostgreSQL** for downstream use in dashboards, analytics, archives, or applications.
 
 Built using **Apache Airflow**, **Astronomer**, **Docker**, and **PostgreSQL**, this project demonstrates how recurring external data ingestion can be turned into a **reliable, repeatable, production-style pipeline**.
+
+---
+
+**Youtube Link:** https://youtu.be/ylcmIiGw-hY?si=znsK0lSpLgISr0iD
 
 ---
 
